@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Provav",
-    "slug": "Provav",
+    "name": "Prova - Cadastro de Produtos",
+    "slug": "prova-cadastro-produtos",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

@@ -1,0 +1,5 @@
+CREATE TABLE produtos (
+  id SERIAL PRIMARY KEY,
+  nome TEXT NOT NULL,
+  preco NUMERIC(10,2) NOT NULL
+);

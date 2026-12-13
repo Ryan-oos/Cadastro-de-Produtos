@@ -1,12 +1,16 @@
 {
-  "name": "provav",
+  "name": "prova-cadastro-produtos",
   "version": "1.0.0",
+  "description": "Prova - App React Native com Expo e Neon para cadastro de produtos",
+  "author": "Ryan da Silva",
   "main": "index.js",
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "expo": "~58.1.3",
     "expo-status-bar": "~58.0.6",
     "react": "19.3.0",
-    "react-native": "0.88.2"
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1"
   },
   "scripts": {
     "start": "expo start",
